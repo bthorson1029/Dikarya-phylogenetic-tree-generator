@@ -11,7 +11,7 @@ Protecting a job moves out of the Actions column into a narrow, icon-only first 
 
 ### Accessibility
 
-- Each lock is a real `<button>` with `aria-pressed`, a stable accessible name ("Protect <job name>") and a tooltip saying what a click does.
+- Each lock is a real `<button>` with `aria-pressed`, a stable accessible name ("Protect" plus the job name) and a tooltip saying what a click does.
 - Reachable with Tab, with a visible focus ring.
 - Light mode uses `journal-gold-ink` for the closed lock and gray-500 for the open one, so both icons meet 3:1 non-text contrast; dark mode uses `journal-gold` / gray-400.
 
